@@ -58,7 +58,7 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://github.com/Dadir-Dev/git-done/raw/main/public/screenshots/GitDone%20-%20dashboard-page.png"
+      <img src="https://github.com/Dadir-Dev/git-done/blob/main/public/Primary%20Logo.png"
            alt="GitDone dashboard" style="width:100%; height:200px; object-fit:cover;"/>
       <br/>
       <b>GitDone</b><br/>
@@ -70,7 +70,7 @@
       <sub>Server Actions · Multi-tenant security · Accessibility</sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/Dadir-Dev/oportuno/raw/main/banner.png"
+      <img src="https://github.com/Dadir-Dev/oportuno/blob/main/public/logo.png"
            alt="Oportuno job board" style="width:100%; height:200px; object-fit:cover;"/>
       <br/>
       <b>Oportuno</b><br/>
